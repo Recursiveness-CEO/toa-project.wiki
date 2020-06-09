@@ -107,6 +107,6 @@ Cliquer sur import projet
 
 
 -----
-*Rédacteur du présent document, responsable Github pour ProjetE4: Miguel.M*
+*Rédacteur du présent document, responsable github/toa-project: Miguel.M*
 
 [1]: https://wiki.eclipse.org/EGit/FAQ
